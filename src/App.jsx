@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 
 const API_URL =
-  'https://c69d3627-9f33-4b4f-86f2-72debec622da-00-k9hchve3rzq8.pike.replit.dev/posts';
+  'https://88c37d3a-0fc3-46bb-8d44-a27e5fa56e23-00-3s9s5p6xzch1x.pike.replit.dev/posts';
 
 export default function App() {
   const [posts, setPosts] = useState([]);
